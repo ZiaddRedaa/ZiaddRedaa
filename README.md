@@ -28,7 +28,7 @@
 
 I'm a **Software Engineering student** focused on building backend systems, data-driven applications, and cloud-ready software.
 
-Current engineering interests:
+My current engineering interests are:
 
 * ⚙️ **Backend Engineering**
 * 📊 **Data Engineering**
@@ -36,89 +36,304 @@ Current engineering interests:
 * 🏗️ **Software Architecture**
 * 🧠 **Data Structures & Algorithms**
 
+I'm currently working on turning my academic knowledge and projects into **production-oriented engineering skills**.
+
+---
+
+## ⚡ What I Build
+
+<div align="center">
+
+<table>
+<tr>
+
+<td align="center" width="33%">
+
+### ⚙️ Backend
+
+ASP.NET Core
+REST APIs
+Entity Framework Core
+Authentication
+Authorization
+SQL Server
+API Design
+
+</td>
+
+<td align="center" width="33%">
+
+### 📊 Data
+
+SQL
+Python
+Data Processing
+ETL Concepts
+Data Pipelines
+Pandas
+Machine Learning
+
+</td>
+
+<td align="center" width="33%">
+
+### ☁️ Cloud
+
+Docker
+CI/CD
+GitHub Actions
+Linux
+Cloud Deployment
+Monitoring
+Automation
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
 ---
 
 ## 🛠️ Tech Stack
 
+<details open>
+<summary><b>💻 Languages</b></summary>
+
+<br>
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,java,python,php,js,dotnet,git,github,docker,githubactions,linux,azure,mysql,postgres,mongodb" />
+<img src="https://skillicons.dev/icons?i=cs,cpp,java,python,php,js" />
 
 </div>
+
+<br>
+
+`C#` `C++` `Java` `Python` `PHP` `JavaScript` `SQL`
+
+</details>
+
+<details open>
+<summary><b>⚙️ Backend & Software Engineering</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=dotnet,postman,git,github" />
+
+</div>
+
+<br>
+
+`ASP.NET Core` `ASP.NET MVC` `.NET` `Entity Framework Core` `REST APIs` `JWT` `Identity` `LINQ` `OOP` `SOLID`
+
+</details>
+
+<details>
+<summary><b>🗄️ Databases & Data</b></summary>
+
+<br>
+
+`SQL Server` `MySQL` `PostgreSQL` `MongoDB` `Database Design` `Query Optimization` `Data Processing`
+
+</details>
+
+<details>
+<summary><b>☁️ Cloud & DevOps</b></summary>
+
+<br>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,azure" />
+
+</div>
+
+<br>
+
+`Docker` `GitHub Actions` `CI/CD` `Linux` `Cloud Deployment`
+
+</details>
+
+<details>
+<summary><b>🤖 AI & Data Science</b></summary>
+
+<br>
+
+`NumPy` `Pandas` `Scikit-learn` `Matplotlib` `Machine Learning` `AI APIs`
+
+</details>
 
 ---
 
 ## 🚀 Featured Projects
 
-> ⚠️ Replace the `#` links below with your actual repo URLs — a profile with no clickable project links is a wasted first impression.
+<details open>
+<summary><b>🛒 Lap Shop — E-Commerce System</b></summary>
 
-<table>
-<tr>
-<td width="50%">
+<br>
 
-### 🛒 [Lap Shop — E-Commerce System](#)
-E-commerce app focused on backend logic, DB design, auth, and admin functionality.
-`C#` `ASP.NET MVC` `Entity Framework` `SQL Server`
+An e-commerce application focused on backend development, database management, authentication, and administrative functionality.
 
-</td>
-<td width="50%">
+**Stack**
 
-### 🖼️ [Online Exhibition](#)
-Database-driven platform for managing and showcasing artwork.
+`C#` `ASP.NET` `MVC` `Entity Framework` `SQL Server`
+
+**Focus**
+
+* Backend business logic
+* Database design
+* Authentication & authorization
+* Product management
+* Administrative functionality
+
+</details>
+
+<br>
+
+<details>
+<summary><b>🖼️ Online Exhibition</b></summary>
+
+<br>
+
+A database-driven web platform for managing and showcasing artwork.
+
+**Stack**
+
 `PHP` `MySQL` `HTML` `CSS`
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+**Focus**
 
-### ✋ [Hand Sign Language Recognition](#)
-ML project for recognizing hand signs from image data.
-`Python` `Pandas` `Scikit-learn`
+* Artwork management
+* Database integration
+* Web application structure
+* User interaction
 
-</td>
-<td width="50%">
+</details>
 
-### ⚡ [CPU Scheduling Simulator](#)
-Interactive JavaFX app simulating CPU scheduling algorithms (SJF, Priority).
+<br>
+
+<details>
+<summary><b>✋ Hand Sign Language Recognition</b></summary>
+
+<br>
+
+A machine learning project for recognizing hand signs from image data.
+
+**Stack**
+
+`Python` `Pandas` `Scikit-learn` `Machine Learning`
+
+**Focus**
+
+* Data preprocessing
+* Model training
+* Classification
+* Model evaluation
+
+</details>
+
+<br>
+
+<details>
+<summary><b>⚡ CPU Scheduling Simulator</b></summary>
+
+<br>
+
+An interactive JavaFX application for simulating CPU scheduling algorithms.
+
+**Stack**
+
 `Java` `JavaFX` `Algorithms`
 
-</td>
-</tr>
-</table>
+**Focus**
+
+* SJF
+* Priority Scheduling
+* Scheduling simulation
+* Algorithm visualization
+
+</details>
 
 ---
 
-## 📊 GitHub Stats
+## 🧠 Engineering Mindset
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ZiaddRedaa&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiaddRedaa&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
+```text
+                         SOFTWARE ENGINEERING
+                                  │
+              ┌───────────────────┼───────────────────┐
+              │                   │                   │
+           BACKEND              DATA               CLOUD
+              │                   │                   │
+            .NET                SQL               Docker
+            APIs                ETL               CI/CD
+          Databases           Pipelines            Linux
+            Auth              Python            Deployment
+              │                   │                   │
+              └───────────────────┼───────────────────┘
+                                  │
+                         SCALABLE SYSTEMS
+```
 
 </div>
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ZiaddRedaa&theme=tokyonight&hide_border=true" width="60%" />
+<img src="./profile-summary-card-output/github/0-profile-details.svg" width="49%" />
+<img src="./profile-summary-card-output/github/3-stats.svg" width="49%" />
 
 </div>
 
-> These use the **github-readme-stats / streak-stats** public APIs directly — no local files, no Action required, no broken images.
+<br>
+
+<div align="center">
+
+<img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="49%" />
+<img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="49%" />
+
+</div>
+
+> These cards are generated automatically by GitHub Actions and stored directly in this repository.
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ZiaddRedaa&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🐍 Contribution Snake
 
-> ⚠️ This one *does* need setup: it only renders if you have the `platane/snk` GitHub Action running on a schedule in this repo, writing to an `output` branch. Without that workflow active, this image will be broken. Set it up here: https://github.com/Platane/snk
-
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake.svg">
-  <img src="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake.svg" alt="GitHub Contribution Snake" width="90%">
-</picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake-dark.svg">
+
+<source
+ media="(prefers-color-scheme: light)"
+ srcset="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake.svg">
+
+<img
+ src="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake.svg"
+ alt="GitHub Contribution Snake"
+ width="90%"> </picture>
 
 </div>
 
@@ -128,7 +343,10 @@ Interactive JavaFX app simulating CPU scheduling algorithms (SJF, Priority).
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZiaddRedaa&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img
+src="https://github-readme-activity-graph.vercel.app/graph?username=ZiaddRedaa&theme=tokyo-night&hide_border=true&area=true"
+width="100%"
+/>
 
 </div>
 
@@ -138,25 +356,129 @@ Interactive JavaFX app simulating CPU scheduling algorithms (SJF, Priority).
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Codeforces-Specialist%20(1400%2B)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
-<img src="https://img.shields.io/badge/Problems%20Solved-900%2B-00599C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ECPC-3%20Editions-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/C%2B%2B-Problem%20Solving-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+
+<img src="https://img.shields.io/badge/ECPC-Competitive%20Programming-111827?style=for-the-badge" />
 
 </div>
 
-`Algorithms` `Data Structures` `STL` `Dynamic Programming` `C++`
+<br>
+
+I regularly practice **Data Structures & Algorithms** and competitive programming.
+
+**Focus Areas**
+
+`Algorithms` `Data Structures` `STL` `Dynamic Programming` `Problem Solving` `C++`
 
 ---
 
 ## 🎯 Current Focus
 
+<div align="center">
+
 |         Area         | Focus                              |
-| :-------------------: | :---------------------------------- |
+| :------------------: | :--------------------------------- |
 |    ⚙️ **Backend**    | ASP.NET Core • APIs • Databases    |
 |     ☁️ **Cloud**     | Docker • CI/CD • Deployment        |
 |      📊 **Data**     | SQL • ETL • Data Pipelines         |
 | 🏗️ **Architecture** | SOLID • Clean Code • System Design |
 |   🧠 **Algorithms**  | Data Structures • Problem Solving  |
+
+</div>
+
+---
+
+## 🚧 Currently Building
+
+<div align="center">
+
+```text
+              ☁️ CLOUD
+                 │
+                 ▼
+            ⚙️ BACKEND
+                 │
+                 ▼
+          📊 DATA SYSTEMS
+                 │
+                 ▼
+        🚀 PRODUCTION SOFTWARE
+```
+
+</div>
+
+> My goal is to understand not only how to **write software**, but how to **design, deploy, maintain, and scale it**.
+
+---
+
+## 📚 Learning Roadmap
+
+<details>
+<summary>☁️ <b>Cloud Engineering</b></summary>
+
+<br>
+
+* Cloud fundamentals
+* Containers
+* Deployment
+* CI/CD
+* Monitoring
+* Infrastructure
+
+</details>
+
+<details>
+<summary>📊 <b>Data Engineering</b></summary>
+
+<br>
+
+* Advanced SQL
+* ETL
+* Data pipelines
+* Data processing
+* Distributed systems
+* Cloud data services
+
+</details>
+
+<details>
+<summary>🏗️ <b>Software Engineering</b></summary>
+
+<br>
+
+* System Design
+* Clean Architecture
+* Design Patterns
+* Testing
+* Scalability
+* Distributed Systems
+
+</details>
+
+---
+
+## ⚡ Fun Zone
+
+<details>
+<summary>👀 Click to see something</summary>
+
+<br>
+
+```bash
+$ whoami
+
+Ziad Reda
+
+$ cat mindset.txt
+
+Build it.
+Break it.
+Understand it.
+Improve it.
+Scale it.
+```
+
+</details>
 
 ---
 
@@ -167,9 +489,11 @@ Interactive JavaFX app simulating CPU scheduling algorithms (SJF, Priority).
 <a href="https://www.linkedin.com/in/ziadreda">
 <img src="https://img.shields.io/badge/LinkedIn-Ziad%20Reda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:ziaddredaa@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-ziaddredaa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://github.com/ZiaddRedaa">
 <img src="https://img.shields.io/badge/GitHub-ZiaddRedaa-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -181,6 +505,8 @@ Interactive JavaFX app simulating CPU scheduling algorithms (SJF, Priority).
 <div align="center">
 
 ### 💡 First make it work. Then make it right. Then make it scale.
+
+<br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B61FF&height=120&section=footer" />
 
