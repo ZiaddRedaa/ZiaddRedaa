@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/image/icon/icon.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project | Ziad Reda</title>
+  <style>
+    :root {
+      --bg: #0A0E17;
+      --surface: #10151F;
+      --surface-2: #161C29;
+      --text: #E7EAF0;
+      --muted: #8891A6;
+      --line: rgba(231, 234, 240, .14);
+      --blue: #3D5AFE;
+      --orange: #FF6B35;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--text);
+      background: radial-gradient(circle at 8% 8%, rgba(61, 90, 254, .2), transparent 34%),
+                  radial-gradient(circle at 92% 90%, rgba(255, 107, 53, .16), transparent 30%), var(--bg);
+    }
+    main { width: min(1120px, 90%); margin: 0 auto; padding: 34px 0 70px; }
+    .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .back:hover, .project-link:hover { color: var(--orange); }
+    .hero { padding: 64px 0 38px; }
+    .eyebrow { color: var(--orange); font: 12px monospace; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { max-width: 850px; margin: 18px 0 14px; font-size: clamp(34px, 7vw, 72px); line-height: 1.02; }
+    .stack { color: var(--blue); font: 600 14px monospace; }
+    .layout { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr); gap: 28px; align-items: start; }
+    .image-panel, .content-panel { background: rgba(16, 21, 31, .9); border: 1px solid var(--line); border-radius: 14px; }
+    .image-panel { padding: 12px; position: sticky; top: 24px; }
+    .project-image { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 9px; background: var(--surface-2); }
+    .content-panel { padding: clamp(24px, 4vw, 42px); }
+    .section + .section { margin-top: 34px; }
+    h2 { margin: 0 0 12px; font-size: 24px; }
+    p { color: var(--muted); line-height: 1.75; margin: 0; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 18px; overflow: hidden; border: 1px solid var(--line); background: var(--line); border-radius: 10px; }
+    .stat { min-width: 0; padding: 16px 12px; background: var(--surface-2); }
+    .stat-value { display: block; color: var(--orange); font: 700 24px monospace; }
+    .stat-label { display: block; margin-top: 5px; color: var(--muted); font-size: 11px; line-height: 1.35; }
+    .tools { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+    .tool { padding: 8px 11px; color: var(--text); background: var(--surface-2); border: 1px solid var(--line); border-radius: 7px; font: 13px monospace; }
+    .project-link { display: inline-block; margin-top: 28px; color: var(--text); font: 14px monospace; text-decoration: none; }
+    @media (max-width: 760px) {
+      main { width: min(94%, 600px); }
+      .hero { padding-top: 42px; }
+      .layout { grid-template-columns: 1fr; }
+      .image-panel { position: static; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../index.html#projects">&larr; Back to projects</a>
+    <header class="hero">
+      <div class="eyebrow">Project case study</div>
+      <h1 id="projectName">Project</h1>
+      <div class="stack" id="projectStack"></div>
+    </header>
+
+    <div class="layout">
+      <div class="image-panel">
+        <img class="project-image" id="projectImage" alt="Project screenshot">
+      </div>
+      <article class="content-panel">
+        <section class="section">
+          <h2>The problem</h2>
+          <p id="projectProblem"></p>
+        </section>
+        <section class="section">
+          <h2>How it solved it</h2>
+          <p id="projectSolution"></p>
+          <div class="stats" id="projectStats"></div>
+        </section>
+        <section class="section">
+          <h2>Tools used</h2>
+          <div class="tools" id="projectTools"></div>
+        </section>
+        <a class="project-link" id="githubLink" target="_blank" rel="noopener noreferrer">View source on GitHub &rarr;</a>
+      </article>
+    </div>
+  </main>
+
+  <script>
+    const projects = {
+      lapshop: {
+        name: 'Lap Shop - E-Commerce Admin Dashboard',
+        image: '../assets/image/Projects/Lapshop.png',
+        stack: 'ASP.NET Core MVC / C# / EF Core / SQL Server',
+        problem: 'Store teams need one reliable place to manage products, categories, inventory, and orders without scattered manual work.',
+        solution: 'Built a structured admin dashboard with CRUD workflows, relational data models, and dependable database operations so daily store management stays organized and traceable.',
+        stats: [['4', 'core admin areas'], ['100%', 'CRUD workflows'], ['1', 'relational data layer']],
+        tools: ['ASP.NET Core MVC', 'C#', 'Entity Framework Core', 'SQL Server'],
+        github: 'https://github.com/ZiaddRedaa/Lap_Shop-.git'
+      },
+      auction: {
+        name: 'Online Exhibition & Auction System',
+        image: '../assets/image/Projects/online.png',
+        stack: 'PHP / MySQL',
+        problem: 'An online art marketplace needs secure user roles, organized artwork listings, and bidding rules that can be represented consistently in a database.',
+        solution: 'Created a relational marketplace with authentication, authorization, artwork management, and a modeled bidding flow for buyers, sellers, and administrators.',
+        stats: [['4', 'main data entities'], ['3', 'user roles'], ['1', 'bidding workflow']],
+        tools: ['PHP', 'MySQL', 'Authentication', 'Authorization'],
+        github: 'https://github.com/ZiaddRedaa/Online-Exhibition-.git'
+      },
+      ecommerce: {
+        name: 'E-Commerce Platform',
+        image: '../assets/image/Projects/E-commerce.png',
+        stack: 'HTML / CSS / JavaScript',
+        problem: 'Customers need a clear shopping experience while administrators need practical control over products, users, and orders.',
+        solution: 'Delivered a responsive storefront and admin dashboard structure that brings browsing, product management, and order handling into one experience.',
+        stats: [['2', 'user experiences'], ['3', 'core management areas'], ['100%', 'responsive layout']],
+        tools: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
+        github: 'https://github.com/ZiaddRedaa'
+      },
+      signlang: {
+        name: 'Hand Sign Language Recognition',
+        image: '../assets/image/Projects/hamd.png',
+        stack: 'CNN / Python / TensorFlow / PyTorch / OpenCV',
+        problem: 'Recognizing hand signs from images requires consistent preprocessing and a model that can distinguish visual patterns across classes.',
+        solution: 'Built an image preparation and augmentation workflow, then trained and evaluated a convolutional model for practical American Sign Language classification.',
+        stats: [['1', 'image pipeline'], ['1', 'CNN model'], ['100%', 'evaluation-focused workflow']],
+        tools: ['Python', 'CNN', 'TensorFlow', 'PyTorch', 'OpenCV'],
+        github: 'https://github.com/ZiaddRedaa/Hand-Sign-Language-.git'
+      },
+      scheduler: {
+        name: 'SJF vs Priority CPU Scheduling Simulator',
+        image: '../assets/image/Projects/SJF.png',
+        stack: 'JavaFX / Java',
+        problem: 'Scheduling algorithms are easier to understand when their execution order and performance can be compared visually with the same workload.',
+        solution: 'Implemented an interactive desktop simulator that runs SJF and Priority scheduling, then presents timing metrics and comparative charts in one dashboard.',
+        stats: [['2', 'algorithms compared'], ['1', 'interactive simulator'], ['3', 'performance views']],
+        tools: ['Java', 'JavaFX', 'Scheduling Algorithms', 'Performance Metrics'],
+        github: 'https://github.com/ZiaddRedaa'
+      }
+    };
+
+    const key = new URLSearchParams(window.location.search).get('project');
+    const project = projects[key];
+    const setText = (id, value) => { document.getElementById(id).textContent = value; };
+
+    if (project) {
+      setText('projectName', project.name);
+      setText('projectStack', project.stack);
+      setText('projectProblem', project.problem);
+      setText('projectSolution', project.solution);
+      document.getElementById('projectImage').src = project.image;
+      document.getElementById('projectImage').alt = project.name + ' screenshot';
+      document.getElementById('githubLink').href = project.github;
+      document.title = project.name + ' | Ziad Reda';
+      document.getElementById('projectStats').innerHTML = project.stats.map(stat =>
+        '<div class="stat"><span class="stat-value">' + stat[0] + '</span><span class="stat-label">' + stat[1] + '</span></div>'
+      ).join('');
+      document.getElementById('projectTools').innerHTML = project.tools.map(tool =>
+        '<span class="tool">' + tool + '</span>'
+      ).join('');
+    } else {
+      setText('projectName', 'Project not found');
+      setText('projectStack', '');
+      setText('projectProblem', 'Please return to the projects section and choose a valid project.');
+      setText('projectSolution', '');
+      document.getElementById('projectImage').style.display = 'none';
+      document.getElementById('githubLink').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

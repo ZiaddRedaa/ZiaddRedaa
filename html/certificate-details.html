@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate | Ziad Reda</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/image/icon/icon.jpg">
+  <style>
+    :root {
+      --bg: #0A0E17;
+      --surface: #10151F;
+      --surface-2: #161C29;
+      --text: #E7EAF0;
+      --muted: #8891A6;
+      --line: rgba(231, 234, 240, .14);
+      --blue: #3D5AFE;
+      --orange: #FF6B35;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+      color: var(--text);
+      background: radial-gradient(circle at 15% 10%, rgba(61, 90, 254, .2), transparent 35%),
+                  radial-gradient(circle at 90% 90%, rgba(255, 107, 53, .16), transparent 32%), var(--bg);
+    }
+    main { width: min(760px, 100%); }
+    .back { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .back:hover { color: var(--orange); }
+    .card {
+      margin-top: 24px;
+      padding: clamp(26px, 6vw, 56px);
+      background: rgba(16, 21, 31, .9);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .3);
+      text-align: center;
+    }
+    .eyebrow { color: var(--orange); font: 12px monospace; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 18px 0 10px; font-size: clamp(30px, 6vw, 52px); line-height: 1.08; }
+    .issuer { margin: 0; color: var(--muted); font-size: 17px; }
+    .preview {
+      min-height: 170px;
+      margin: 34px 0 26px;
+      display: grid;
+      place-items: center;
+      border: 1px dashed var(--line);
+      border-radius: 12px;
+      background: var(--surface-2);
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .preview p { max-width: 420px; margin: 20px; }
+    .certificate-image {
+      display: none;
+      width: 100%;
+      max-height: 620px;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+    .back-button {
+      display: inline-block;
+      padding: 13px 20px;
+      border-radius: 999px;
+      color: white;
+      background: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .back-button:hover { background: var(--orange); }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../index.html">&larr; Back to portfolio</a>
+    <section class="card" aria-live="polite">
+      <div class="eyebrow">Certificate</div>
+      <h1 id="certificateName">Certificate</h1>
+      <p class="issuer" id="certificateIssuer"></p>
+      <div class="preview">
+        <img class="certificate-image" id="certificateImage" alt="Certificate preview">
+        <p id="previewMessage">Certificate details are loading...</p>
+      </div>
+      <a class="back-button" href="../index.html#certificates">View all certificates</a>
+    </section>
+  </main>
+  <script>
+    const certificates = {
+      dotnet: ['.NET Development Diploma', 'IT Legend',"../assets/image/cer/it.jpg"],
+      empowerup: ['Empower Up', 'American Embassy',"../assets/image/cer/am.png"],
+      uiux: ['UI & UX Design', 'GMMAL TECH', '../assets/image/cer/ux.png'],
+      deeplearning: ['Getting Started with Deep Learning', 'Nvidia',"../assets/image/cer/deep.png"],
+      promptengineering: ['Prompt Engineering', 'GMMAL TECH' , "../assets/image/cer/pro.png"],
+      aifoundation: ['AI Foundation', 'Anthropic',"../assets/image/cer/clo.png"],
+      mlinternship: ['Machine Learning Internship - Excellent', 'NTI - National Training Institute',"../assets/image/cer/nti.png"],
+      cybersecurity: ['Cyber Security Fundamentals', 'BUE - British University in Egypt', "../assets/image/cer/cyber.jpeg"]
+    };
+
+    const key = new URLSearchParams(window.location.search).get('certificate');
+    const certificate = certificates[key];
+    const name = document.getElementById('certificateName');
+    const issuer = document.getElementById('certificateIssuer');
+    const message = document.getElementById('previewMessage');
+    const image = document.getElementById('certificateImage');
+
+    if (certificate) {
+      name.textContent = certificate[0];
+      issuer.textContent = certificate[1];
+      document.title = certificate[0] + ' | Ziad Reda';
+      if (certificate[2]) {
+        image.src = certificate[2];
+        image.alt = certificate[0] + ' certificate';
+        image.style.display = 'block';
+        message.style.display = 'none';
+      } else {
+        message.textContent = 'Certificate preview will appear here when its image or PDF is added to the project.';
+      }
+    } else {
+      name.textContent = 'Certificate not found';
+      issuer.textContent = 'Please return to the certificates section.';
+      message.textContent = 'The selected certificate is not available.';
+    }
+  </script>
+</body>
+</html>

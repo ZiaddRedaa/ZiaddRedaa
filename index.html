@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ziad Reda — Backend Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="/assets/image/icon/icon.jpg">
+
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="logo">ZR<span class="dot">.</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+      <a href="#contact" class="nav-cta">Let's talk</a>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-spotlight" id="heroSpotlight"></div>
+  <div class="grid-overlay"></div>
+  <div class="blob blob-1" data-speed="0.15"></div>
+  <div class="blob blob-2" data-speed="0.25"></div>
+  <div class="blob blob-3" data-speed="-0.18"></div>
+
+    <div class="hero-inner">
+    <div>
+        <div class="terminal">
+        <div class="terminal-bar"><span></span><span></span><span></span></div>
+        <div class="terminal-body" id="terminalBody"></div>
+        </div>
+
+        <div class="badge-current"><span class="pulse"></span> Currently: Backend AI Engineering Cohort @ FlyRank.ai</div>
+
+        <h1 class="hero-title">
+        <span class="title-line"><span class="word-in">Hello, I'm</span></span>
+        <span class="title-line"><span class="word-in accent">Ziad Reda</span></span>
+        <span class="title-line"><span class="word-in accent2">Software Engineer</span></span>
+        </h1>
+        <div class="hero-actions">
+        <div class="cv-dropdown">
+    <button class="btn btn-solid cv-btn" type="button" aria-expanded="false" aria-haspopup="true">Download CV ↓</button>
+        <div class="cv-menu">
+            <a href="assets/cv/backend/Ziad_Reda_CV.pdf" download>Backend CV</a>
+            <a href="assets/cv/data/Ziad_Reda_CV.pdf" download>Data Engineering CV</a>
+        </div>
+</div>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+        </div>
+</section>
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>ASP.NET CORE</span><span>C#</span><span>ENTITY FRAMEWORK CORE</span><span>SQL SERVER</span>
+    <span>CLEAN ARCHITECTURE</span><span>SOLID PRINCIPLES</span><span>REST APIs</span><span>C++</span>
+    <span>COMPETITIVE PROGRAMMING</span><span>DATA WAREHOUSING</span>
+    <span>ASP.NET CORE</span><span>C#</span><span>ETL / ELT PIPELINES</span><span>SQL SERVER</span>
+    <span>APACHE SPARK</span><span>APACHE KAFKA</span><span>DATA MODELING</span><span>C++</span>
+    <span>COMPETITIVE PROGRAMMING</span><span>MACHINE LEARNING</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+          <!-- add maring here  -->
+      <div class="about-text reveal reveal-delay-1">
+        <h2 class="section-title" style="margin-bottom:26px; margin-left: 80px;">Who is <strong style="color: #FF6B35;">Ziad</strong>?</h2>
+        <p><strong>Software Engineering</strong> specialized in <strong>Backend Development</strong> and <strong>Data Engineering</strong>, combining a solid foundation in C++, C#, Python, Data Structures, and Algorithms with expertise in building scalable, production-ready systems.On the <strong>Backend side</strong>, I design and implement secure RESTful APIs, robust microservices, and high-performance databases using ASP.NET Core, Entity Framework Core, and SQL Server. On thes <strong>Data Engineering side</strong>, I focus on constructing reliable ETL/ELT pipelines, managing data processing streams, and optimizing modern database architecture. Driven by core software engineering principles, I am passionate about solving complex system challenges, transforming raw data into actionable assets, and deploying scalable end-to-end solutions.. I also enjoy building with machine learning, solving algorithmic problems, and turning technical ideas into products that feel thoughtful and practical.</p>
+
+        <div class="fact-grid" style="margin-left: 20px;margin-right: 20px;">
+          <div class="fact"><span class="k">Name</span><span class="v">Ziad Reda</span></div>
+          <div class="fact"><span class="k">Location</span><span class="v">Cairo, Egypt</span></div>
+          <div class="fact"><span class="k">University</span><span class="v">Helwan University</span></div>
+          <div class="fact"><span class="k">Graduation Year</span><span class="v">2028</span></div>
+          <div class="fact"><span class="k">Specialization</span><span class="v">Software Engineering</span></div>
+          <div class="fact"><span class="k">Experience</span><span class="v">3+ internships</span></div>
+          <div class="fact"><span class="k">Focus Areas</span><span class="v">Backend & Data Engineering</span></div>
+          <div class="fact"><span class="k">Languages</span><span class="v">Arabic, English, French</span></div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="blob blob-soft-c" data-speed="-0.05"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">02 · Skills</div>
+    <h2 class="section-title reveal">What I build with.</h2>
+    <p class="section-sub reveal">No percentage bars — just the languages, frameworks, and tools I actually
+      reach for, grouped the way I use them.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Languages</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M7 3v18M17 3v18"/></svg></div>
+        </div>
+        <span class="count">7 languages</span>
+        <div class="tag-cloud">
+          <span class="tag">C#</span><span class="tag">C++</span><span class="tag">Java</span>
+          <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Backend Development</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><path d="M8 12h8"/></svg></div>
+        </div>
+        <span class="count">core stack</span>
+        <div class="tag-cloud">
+          <span class="tag">ASP.NET Core</span><span class="tag">.NET Framework</span><span class="tag">MVC</span>
+          <span class="tag">REST APIs</span><span class="tag">EF Core</span><span class="tag">JWT / Identity</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Databases</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 6c0-1.1 3.1-2 7-2s7 .9 7 2v12c0 1.1-3.1 2-7 2s-7-.9-7-2Z"/><path d="M5 12c0 1.1 3.1 2 7 2s7-.9 7-2"/></svg></div>
+        </div>
+        <span class="count">data layer</span>
+        <div class="tag-cloud">
+          <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Database Design</span><span class="tag">Query Optimization</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Concepts</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4 4 7v5c0 4.2 2.8 7.5 8 10 5.2-2.5 8-5.8 8-10V7l-8-3Z"/></svg></div>
+        </div>
+        <span class="count">foundations</span>
+        <div class="tag-cloud">
+          <span class="tag">OOP</span><span class="tag">SOLID</span><span class="tag">Repository Pattern</span>
+          <span class="tag">Data Structures</span><span class="tag">Algorithms</span><span class="tag">STL</span>
+          <span class="tag">Multithreading</span><span class="tag">Networking</span><span class="tag">Machine Learning</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Tools & Platforms</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 5h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="M8 8h8"/></svg></div>
+        </div>
+        <span class="count">workflow</span>
+        <div class="tag-cloud">
+          <span class="tag">Git / GitHub</span><span class="tag">Visual Studio</span><span class="tag">Postman</span>
+          <span class="tag">LINQ</span><span class="tag">JSON</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Ways of Working</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14"/><path d="M7 12h10"/><path d="M9 17h6"/></svg></div>
+        </div>
+        <span class="count">process</span>
+        <div class="tag-cloud">
+          <span class="tag">Agile / Scrum</span><span class="tag">SDLC</span><span class="tag">UML Diagrams</span>
+          <span class="tag">Requirements Engineering</span>
+        </div>
+      </div>
+        <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Frontend Development</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14"/><path d="M7 12h10"/><path d="M9 17h6"/></svg></div>
+        </div>
+        <span class="count">Skills</span>
+        <div class="tag-cloud">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          <span class="tag">Bootstrap</span>  <span class="tag"> Responsive Design </span> 
+        </div>
+      </div>
+        <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>AI & Data</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14"/><path d="M7 12h10"/><path d="M9 17h6"/></svg></div>
+        </div>
+        <span class="count">Skills</span>
+        <div class="tag-cloud">
+          <span class="tag">Machine Learning</span><span class="tag">Deep Learning</span><span class="tag">Data Preprocessing</span>
+          <span class="tag">Model Evaluation</span> <span class="tag"> Prompt Engineering</span>
+        </div>
+      </div>
+        <div class="skill-card reveal">
+        <div class="skill-card-head">
+          <h3>Operating Systems</h3>
+          <div class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14"/><path d="M7 12h10"/><path d="M9 17h6"/></svg></div>
+        </div>
+        <span class="count">Skills</span>
+        <div class="tag-cloud">
+          <span class="tag">Windows</span><span class="tag">Linux</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="blob blob-soft-b" data-speed="0.08"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">03 · Experience</div>
+    <h2 class="section-title reveal">Internships & Training,<br>focused on Backend & Data.</h2>
+    <p class="section-sub reveal">Ordered chronologically — from latest to earliest.</p>
+
+    <div class="timeline" id="timeline">
+      <div class="timeline-fill" id="timelineFill"></div>
+
+      <!-- 01: FlyRank.ai (Current/Summer 2026) -->
+      <div class="t-item current reveal">
+        <div class="t-num">01</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Backend AI Engineering Intern</h3><span class="t-date">Summer 2026</span></div>
+          <div class="t-org">FlyRank.ai</div>
+          <ul class="t-list">
+            <li>Built backend services using Next.js integrated with Supabase and PostgreSQL for data persistence.</li>
+            <li>Integrated AI capabilities into backend workflows using OpenAI and Anthropic APIs.</li>
+            <li>Implemented schema validation and type-safe data handling using Zod.</li>
+            <li>Collaborated with the engineering team to design and deliver AI-powered backend features.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 02: CIB (Summer 2026) -->
+      <div class="t-item reveal">
+        <div class="t-num">02</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Digital Banking Intern</h3><span class="t-date">Summer 2026</span></div>
+          <div class="t-org">Commercial International Bank (CIB), Cairo, Egypt</div>
+          <ul class="t-list">
+            <li>Completed hands-on training in digital banking operations and financial technology.</li>
+            <li>Gained practical exposure to banking systems, cybersecurity awareness, and customer-centric digital services.</li>
+            <li>Collaborated with mentors on real-world case studies and problem-solving activities.</li>
+            <li>Strengthened communication, teamwork, and professional workplace skills.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 03: NTI Cloud Essentials (2026) -->
+      <div class="t-item reveal">
+        <div class="t-num">03</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Cloud Essentials Trainee</h3><span class="t-date">2026</span></div>
+          <div class="t-org">NTI (National Training Institute), Cairo, Egypt</div>
+          <ul class="t-list">
+            <li>Completed a 120-hour intensive Cloud Essentials training program covering cloud computing, infrastructure, networking, storage, security, and virtualization fundamentals.</li>
+            <li>Developed foundational knowledge of cloud architectures, services, and deployment models relevant to modern data and software systems.</li>
+            <li>Gained hands-on experience with cloud infrastructure concepts and practical administration tasks through guided labs.</li>
+            <li>Built a strong foundation in cloud technologies to support scalable data engineering and backend solutions.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 04: CodeNova Technologies (Mar 2026) -->
+      <div class="t-item reveal">
+        <div class="t-num">04</div>
+        <div class="t-content">
+          <div class="t-top"><h3>C++ Development Intern</h3><span class="t-date">Mar 2026</span></div>
+          <div class="t-org">CodeNova Technologies</div>
+          <ul class="t-list">
+            <li>Completed structured multi-level C/C++ development tasks covering core systems programming concepts across Basic, Intermediate, and Advanced levels.</li>
+            <li>Developed a console-based Student Management System using structs, file I/O, pointers, and a full CRUD menu-driven interface.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 05: NTI Machine Learning (Aug – Sep 2025) -->
+      <div class="t-item reveal">
+        <div class="t-num">05</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Machine Learning Intern</h3><span class="t-date">Aug – Sep 2025</span></div>
+          <div class="t-org">NTI (National Training Institute), Cairo, Egypt</div>
+          <ul class="t-list">
+            <li>Completed a 120-hour program building data processing pipelines using Python for structured datasets.</li>
+            <li>Developed and evaluated machine learning models, achieving improved prediction accuracy across test cases.</li>
+            <li>Collaborated within a team to plan tasks, track progress, and deliver technical documentation.</li>
+            <li>Completed soft-skills training in time management, teamwork, and leadership.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 06: BUE Cybersecurity (2024) -->
+      <div class="t-item reveal">
+        <div class="t-num">06</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Cybersecurity Fundamentals Trainee</h3><span class="t-date">2024</span></div>
+          <div class="t-org">British University in Egypt (BUE) & Impact</div>
+          <ul class="t-list">
+            <li>Studied fundamental cybersecurity concepts, including common threats, vulnerabilities, and attack vectors.</li>
+            <li>Learned essential principles of network security, authentication, access control, and data protection.</li>
+            <li>Gained practical understanding of cybersecurity best practices and secure system design.</li>
+            <li>Developed awareness of security risks and techniques for protecting software and digital systems.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" style="border-bottom:1px solid var(--line); position:relative;">
+  <div class="blob blob-soft-a" data-speed="-0.06"></div>
+  <div class="wrap projects-intro">
+    <div class="eyebrow reveal">04 · Projects</div>
+    <h2 class="section-title reveal">Five builds, five<br>different problems.</h2>
+    <p class="section-sub reveal" style="margin-bottom: 50px;">Scroll down — this section moves sideways. Each card is a real project,
+      not a mock-up.</p>
+  </div>
+
+  <div class="hscroll-wrapper" id="hscrollWrapper">
+    <div class="hscroll-sticky">
+      <div class="hscroll-track" id="hscrollTrack">
+
+        <article class="project-card" data-project-link="html/project-details.html?project=lapshop">
+          <div class="project-media">
+            <div class="photo-frame reveal-img" data-project-photo>
+              <div class="photo-placeholder">
+                <span class="ph-glyph">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M8 15l2.5-2.5 2 2 3.5-4"/></svg>
+                </span>
+                <span class="ph-tag">Project Image</span>
+              </div>
+              <img class="user-photo" src="assets/image/Projects/Lapshop.png" alt="Lap Shop admin dashboard screenshot">
+            </div>
+            <div class="project-index">01 / 05</div>
+          </div>
+          <div class="project-body">
+            <h3>Lap Shop — E-Commerce Admin Dashboard</h3>
+            <p class="project-description">A full-featured admin dashboard for managing products, orders, and inventory with a clean backend workflow.</p>
+            <div class="project-stack">ASP.NET Core MVC · C# · EF Core · SQL Server</div>
+            <ul>
+              <li>Built CRUD flows for products, orders, and categories.</li>
+              <li>Designed relational data models and entity relationships.</li>
+              <li>Used EF Core and SQL Server for reliable data operations.</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/ZiaddRedaa/Lap_Shop-.git" target="_blank" class="project-link">GitHub ↗</a>
+              <a href="#contact" class="project-link">about</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-project-link="html/project-details.html?project=auction">
+          <div class="project-media">
+            <div class="photo-frame reveal-img" data-project-photo>
+              <div class="photo-placeholder">
+                <span class="ph-glyph">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M6 7v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7"/><path d="M9 11h6"/><path d="M9 15h4"/></svg>
+                </span>
+                <span class="ph-tag">Project Image</span>
+              </div>
+              <img class="user-photo" src="assets/image/Projects/online.png" alt="Auction system screenshot">
+            </div>
+            <div class="project-index">02 / 05</div>
+          </div>
+          <div class="project-body">
+            <h3>Online Exhibition & Auction System</h3>
+            <p class="project-description">A marketplace experience with user roles, artwork listings, and secure bidding logic.</p>
+            <div class="project-stack">PHP · MySQL</div>
+            <ul>
+              <li>Built a relational schema for users, artworks, bids, and roles.</li>
+              <li>Implemented authentication and authorization for the platform.</li>
+              <li>Modeled realistic auction flow and transaction handling.</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/ZiaddRedaa/Online-Exhibition-.git" target="_blank" class="project-link">GitHub ↗</a>
+              <a href="#contact" class="project-link">about</a>
+            </div>
+          </div>
+        </article>
+        
+
+
+  <article class="project-card" data-project-link="html/project-details.html?project=ecommerce">
+          <div class="project-media">
+            <div class="photo-frame reveal-img" data-project-photo>
+              <div class="photo-placeholder">
+                <span class="ph-glyph">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 9h8"/><path d="M8 13h5"/><path d="M8 17h3"/></svg>
+                </span>
+                <span class="ph-tag">Project Image</span>
+              </div>
+              <img class="user-photo" src="assets/image/Projects/E-commerce.png" alt="CPU scheduler simulator screenshot">
+            </div>
+            <div class="project-index">03 / 05</div>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce Platform</h3>
+            <p class="project-description">A feature-rich online shopping experience with product management and secure checkout.</p>
+            <div class="project-stack">HTML · CSS · JavaScript</div>
+            <ul>
+              <li>Built a responsive frontend with modern View.</li>
+              <li>Implemented secure payment processing and order management.</li>
+              <li>Implemented Admin Dashboard for product and user management.</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/ZiaddRedaa/E-commerce-project-for-IT-section.git" target="_blank" class="project-link">GitHub ↗</a>
+              <a href="#contact" class="project-link">about</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-link="html/project-details.html?project=signlang">
+          <div class="project-media">
+            <div class="photo-frame reveal-img" data-project-photo>
+              <div class="photo-placeholder">
+                <span class="ph-glyph">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h5"/><path d="M4 6h16"/><path d="M5 6v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V6"/></svg>
+                </span>
+                <span class="ph-tag">Project Image</span>
+              </div>
+              <img class="user-photo" src="assets/image/Projects/hamd.png" alt="Hand sign language CNN demo screenshot">
+            </div>
+            <div class="project-index">04 / 05</div>
+          </div>
+          <div class="project-body">
+            <h3>Hand Sign Language Recognition</h3>
+            <p class="project-description">A CNN-driven image classifier for American Sign Language with a strong evaluation focus.</p>
+            <div class="project-stack">CNN · Python · TensorFlow / PyTorch · OpenCV</div>
+            <ul>
+              <li>Built an image preprocessing and augmentation pipeline.</li>
+              <li>Trained and evaluated a convolutional model with strong accuracy.</li>
+              <li>Focused on practical computer-vision experimentation.</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/ZiaddRedaa/Hand-Sign-Language-.git" target="_blank" class="project-link">GitHub ↗</a>
+              <a href="#contact" class="project-link">about</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-project-link="html/project-details.html?project=scheduler">
+          <div class="project-media">
+            <div class="photo-frame reveal-img" data-project-photo>
+              <div class="photo-placeholder">
+                <span class="ph-glyph">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12"/><path d="M8 6v12a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V6"/><path d="M10 10h4"/><path d="M10 14h2"/></svg>
+                </span>
+                <span class="ph-tag">Project Image</span>
+              </div>
+              <img class="user-photo" src="assets/image/Projects/SJF.png" alt="CPU scheduler simulator screenshot">
+            </div>
+            <div class="project-index">05 / 05</div>
+          </div>
+          <div class="project-body">
+            <h3>SJF vs Priority CPU Scheduling Simulator</h3>
+            <p class="project-description">An interactive desktop app comparing scheduling algorithms with visual performance metrics.</p>
+            <div class="project-stack">JavaFX · Java</div>
+            <ul>
+              <li>Built a modular JavaFX application with clear simulation logic.</li>
+              <li>Generated comparative charts and timing metrics for scheduling behavior.</li>
+              <li>Presented scheduling outcomes in a simple, intuitive dashboard.</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/ZiaddRedaa/SJF-vs-Priority-.git" target="_blank" class="project-link">GitHub ↗</a>
+              <a href="#contact" class="project-link">about</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="hscroll-hint"><span>Scroll</span><div class="track"><div class="fill" id="hscrollFill"></div></div><span>Projects</span></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" id="courses">
+  <div class="wrap">
+    <div class="eyebrow reveal">04 · Education & Training</div>
+    <h2 class="section-title reveal">Specialized Diplomas<br>& Professional Programs.</h2>
+
+    <div class="timeline">
+      
+      <!-- DEPI Data Engineer Program -->
+      <div class="t-item reveal">
+        <div class="t-num">01</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Data Engineer Trainee — Microsoft Data Engineer Program</h3><span class="t-date">2026</span></div>
+          <div class="t-org">DEPI (Digital Egypt Pioneers Initiative)</div>
+          <ul class="t-list">
+            <li>Completed a 252-hour intensive Data Engineering program covering Python, SQL, database management, data pipelines, and big data processing.</li>
+            <li>Developed practical skills in designing and implementing scalable data pipelines and data processing workflows.</li>
+            <li>Worked with Microsoft Azure technologies and studied cloud-based data engineering and deployment practices.</li>
+            <li>Prepared for the Microsoft Azure Data Engineer Associate certification through hands-on training and real-world data engineering scenarios.</li>
+            <li>Applied AI concepts to data engineering workflows and explored AI-driven solutions for data processing and analytics.</li>
+            <li>Developed a capstone project integrating data engineering concepts into a practical end-to-end solution.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- NVIDIA Deep Learning -->
+      <div class="t-item reveal">
+        <div class="t-num">02</div>
+        <div class="t-content">
+          <div class="t-top"><h3>Getting Started with Deep Learning</h3><span class="t-date">2026</span></div>
+          <div class="t-org">NVIDIA</div>
+          <ul class="t-list">
+            <li>Learned the fundamental concepts of deep learning, neural networks architecture, and model training processes.</li>
+            <li>Explored supervised learning, model evaluation, and applied AI concepts to practical scenarios.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- IT Legend .NET Diploma -->
+      <div class="t-item reveal">
+        <div class="t-num">03</div>
+        <div class="t-content">
+          <div class="t-top"><h3>.NET Development Diploma</h3><span class="t-date">2025</span></div>
+          <div class="t-org">IT Legend</div>
+          <ul class="t-list">
+            <li>Developed a strong foundation in C#, OOP principles, ASP.NET Core backend applications, and SQL databases.</li>
+            <li>Applied software engineering practices to build structured, production-ready applications.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ============ CERTIFICATES ============ -->
+<section class="section" id="certificates">
+  <div class="wrap">
+    <div class="eyebrow reveal">05 · Certificates</div>
+    <h2 class="section-title reveal">Recognitions that reflect the journey.</h2>
+    <div class="cert-list reveal reveal-delay-1" style="margin-top:40px;">
+    
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=dotnet">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M9.5 12.5l1.5 1.5 3.5-4"/></svg></div>
+        <div><div class="cert-name">.NET Development Diploma</div><div class="cert-issuer">IT Legend</div></div>
+      </div>
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=empowerup">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M8 12h8"/><path d="M10 9h4"/></svg></div>
+        <div><div class="cert-name">Empower Up</div><div class="cert-issuer">American Embassy</div></div>
+      </div>
+
+
+
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=uiux">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M9 15l1.5-3 1.5 1.5 1.5-2.5"/></svg></div>
+        <div><div class="cert-name">UI & UX Design</div><div class="cert-issuer">GMMAL TECH</div></div>
+      </div>
+
+
+
+
+
+
+
+
+
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=deeplearning">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M10 12h4"/><path d="M9 15h6"/></svg></div>
+        <div><div class="cert-name">Getting Started with Deep Learning</div><div class="cert-issuer">Nvidia</div></div>
+      </div>
+
+
+
+
+
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=promptengineering">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M8 9h8"/><path d="M9 13h6"/></svg></div>
+        <div><div class="cert-name">Prompt Engineering</div><div class="cert-issuer">GMMAL TECH</div></div>
+      </div>
+
+
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=aifoundation">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M9 10h6"/><path d="M10 14h4"/></svg></div>
+        <div><div class="cert-name">AI Foundation</div><div class="cert-issuer">Anthropic</div></div>
+      </div>
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=mlinternship">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M9 9h6"/><path d="M10 13h4"/></svg></div>
+        <div><div class="cert-name">Machine Learning Internship — Excellent</div><div class="cert-issuer">NTI — National Training Institute</div></div>
+      </div>
+      <div class="cert-item" data-cert-link="html/certificate-details.html?certificate=cybersecurity">
+        <div class="cert-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 4v5c0 4.2-2.8 7.5-7 9-4.2-1.5-7-4.8-7-9V7l7-4z"/><path d="M9.5 12.5l1.5 1.5 3.5-4"/></svg></div>
+        <div><div class="cert-name">Cyber Security Fundamentals</div><div class="cert-issuer">BUE — British University in Egypt</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPETITIVE PROGRAMMING ============ -->
+ 
+<section class="section" id="cp">
+  <div class="blob blob-soft-d" data-speed="0.07"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">05 · Competitive Programming</div>
+    <h2 class="section-title reveal">Algorithms, under a clock.</h2>
+    <p class="section-sub reveal">ECPC — Egyptian Collegiate Programming Contest, 2025–2026. A 3-person
+      team, solving under real competitive time pressure.</p>
+
+    <div class="cp-stats reveal reveal-delay-1">
+      <div class="cp-stat"><div class="num" data-count="3">0</div><div class="label">ECPC EDITIONS ENTERED</div></div>
+      <div class="cp-stat"><div class="num">Top 10%</div><div class="label">AMONG UNIVERSITY TEAMS</div></div>
+      <div class="cp-stat"><div class="num" data-count="3">0</div><div class="label">PEOPLE ON THE TEAM</div></div>
+    </div>
+
+    <div class="cp-algos reveal reveal-delay-2">
+      <span class="tag">Dynamic Programming</span><span class="tag">Graph Theory</span>
+      <span class="tag">Dijkstra's Algorithm</span><span class="tag">Binary Search</span>
+      <span class="tag">Two Pointers</span><span class="tag">Bitmask</span><span class="tag">Hashing</span>
+      <span class="tag">Sparse Tables</span><span class="tag">Number Theory</span><span class="tag">Greedy</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+  <div class="blob blob-soft-c" data-speed="-0.07"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">06 · Education & Certifications</div>
+    <h2 class="section-title reveal">Still learning, on purpose.</h2>
+
+    <div class="edu-card reveal" style="margin-top:56px;">
+      <div class="edu-year">EXPECTED 2028</div>
+      <h3>Bachelor of Software Engineering</h3>
+      <div class="edu-org">Faculty of Computers and Artificial Intelligence, Helwan University — Cairo, Egypt</div>
+      <p class="desc">Coursework and self-driven practice spanning data structures, algorithms, databases,
+        software engineering process, and backend web development — with ASP.NET Core as the throughline.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="section" id="achievements">
+  <div class="wrap">
+    <div class="eyebrow reveal">07 · Achievements</div>
+    <h2 class="section-title reveal">Performance, consistency, and curiosity.</h2>
+    <div class="achievement-grid reveal reveal-delay-1">
+      <div class="achievement-card">
+        <h3>LeetCode</h3>
+        <p>Focused on problem-solving practice across arrays, graphs, trees, and dynamic programming.</p>
+        <div class="achievement-links"><a href="https://leetcode.com/u/Ziad404/">View profile ↗</a></div>
+      </div>
+      <div class="achievement-card">
+        <h3>Codeforces</h3>
+        <p>Strengthening competitive programming foundations with regular contests and deep analysis.</p>
+        <div class="achievement-links"><a href="https://codeforces.com/profile/Ziad_Redaa">View profile ↗</a></div>
+      </div>
+      <div class="achievement-card">
+        <h3>GitHub Stats</h3>
+        <p>Building portfolio projects and maintaining a record of practical coding experiments.</p>
+        <div class="achievement-links"><a href="https://github.com/ZiaddRedaa" target="_blank">GitHub ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="blob blob-soft-a" data-speed="0.06"></div>
+  <div class="blob blob-soft-b" data-speed="-0.09"></div>
+  <div class="wrap contact-wrap">
+    <div class="eyebrow reveal" style="justify-content:center;">08 · Contact</div>
+    <h2 class="contact-title reveal">Let's build<br>something reliable.</h2>
+    <p class="contact-sub reveal reveal-delay-1">Open to backend / .NET internships and entry-level roles.
+      Reach out by email or phone — I usually reply within a day.</p>
+
+    <div class="contact-links reveal reveal-delay-2">
+      <a href="mailto:ziaddredaa@gmail.com" class="contact-link solid">✉ ziaddredaa@gmail.com</a>
+      <a href="tel:+201271722500" class="contact-link">📞 +20 127 172 2500</a>
+      <a href="https://github.com/ZiaddRedaa" target="_blank" class="contact-link">GitHub ↗</a>
+      <a href="https://linkedin.com/in/ziadreda" target="_blank" class="contact-link">LinkedIn ↗</a>
+      <a href="https://codeforces.com/profile/Ziad_Redaa" target="_blank" class="contact-link">Codeforces ↗</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Ziad Reda .</span>
+      <span>Nasser City, Cairo, Egypt</span>
+    </div>
+  </footer>
+</section>
+
+<!-- ============ MOUSE-TRACKING ROBOT BUDDY ============ -->
+<div class="mouse-bot-float" id="mouseBotFloat" aria-hidden="true">
+  <div class="mouse-bot-rig" id="mouseBotRig">
+    <svg id="mouseBotSvg" viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+      <!-- antenna -->
+      <line x1="60" y1="10" x2="60" y2="24" stroke="var(--line-strong)" stroke-width="3" stroke-linecap="round"/>
+      <circle class="bot-antenna-light" cx="60" cy="8" r="5" fill="var(--orange)"/>
+
+      <!-- head -->
+      <rect x="18" y="24" width="84" height="58" rx="18" fill="var(--bg-elevated)" stroke="var(--line-strong)" stroke-width="2"/>
+
+      <!-- eye sockets -->
+      <circle cx="44" cy="53" r="15" fill="var(--bg)" stroke="var(--line-strong)" stroke-width="1.5"/>
+      <circle cx="76" cy="53" r="15" fill="var(--bg)" stroke="var(--line-strong)" stroke-width="1.5"/>
+
+      <!-- pupils: moved live by JS to track the cursor -->
+      <circle class="bot-pupil" id="botPupilL" cx="44" cy="53" r="6.5" fill="var(--blue)"/>
+      <circle class="bot-pupil" id="botPupilR" cx="76" cy="53" r="6.5" fill="var(--blue)"/>
+
+      <!-- eyelids: animate height for blinking -->
+      <rect class="bot-eyelid" id="botLidL" x="29" y="38" width="30" height="0" fill="var(--bg-elevated)"/>
+      <rect class="bot-eyelid" id="botLidR" x="61" y="38" width="30" height="0" fill="var(--bg-elevated)"/>
+
+      <!-- body -->
+      <rect x="28" y="88" width="64" height="42" rx="15" fill="var(--bg-elevated)" stroke="var(--line-strong)" stroke-width="2"/>
+      <circle class="bot-chest-light" cx="60" cy="109" r="7" fill="var(--orange-soft)" stroke="var(--orange)" stroke-width="1.5"/>
+
+      <!-- arms -->
+      <rect x="14" y="94" width="12" height="26" rx="6" fill="var(--bg-elevated)" stroke="var(--line-strong)" stroke-width="2"/>
+      <rect x="94" y="94" width="12" height="26" rx="6" fill="var(--bg-elevated)" stroke="var(--line-strong)" stroke-width="2"/>
+    </svg>
+  </div>
+</div>
+
+<script src = "assets/js/main.js"></script>
+</body>
+</html>
