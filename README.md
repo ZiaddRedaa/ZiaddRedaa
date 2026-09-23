@@ -1,24 +1,24 @@
 <div align="center">
 
-# 👋 Hi, I'm Ziad Reda
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:00F7FF&height=180&section=header&text=Ziad%20Reda&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%20%7C%20Backend%20%7C%20Data%20Engineering&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&width=760&lines=Software+Engineer;Backend+Engineer;Data+Engineer;Cloud+%26+DevOps+Enthusiast;Building+Scalable+Systems;Always+Learning+%26+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=900&color=00F7FF&center=true&vCenter=true&width=750&lines=I+don't+just+write+code.;I+build%2C+break%2C+learn%2C+and+build+again.;Backend+%7C+Data+Engineering+%7C+Problem+Solving;Turning+ideas+into+working+systems." alt="Typing SVG" />
 
-<br>
+<p>
+<a href="https://github.com/ZiaddRedaa"><img src="https://img.shields.io/github/followers/ZiaddRedaa?label=Followers&style=for-the-badge&logo=github" /></a>
+<a href="https://github.com/ZiaddRedaa?tab=repositories"><img src="https://img.shields.io/github/stars/ZiaddRedaa?affiliations=OWNER&style=for-the-badge&logo=github" /></a>
+<a href="mailto:ziaddredaa@gmail.com"><img src="https://img.shields.io/badge/Email-ziaddredaa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-<a href="https://github.com/ZiaddRedaa">
-  <img src="https://img.shields.io/badge/GitHub-ZiaddRedaa-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/ziadreda">
-  <img src="https://img.shields.io/badge/LinkedIn-Ziad%20Reda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:ziaddredaa@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=ZiaddRedaa&style=for-the-badge&label=PROFILE+VIEWS" />
+<!-- Quick nav -->
+<p>
+<a href="#-about-me">About</a> •
+<a href="#-what-i-work-with">Skills</a> •
+<a href="#-featured-projects">Projects</a> •
+<a href="#-problem-solving--achievements">Achievements</a> •
+<a href="#-github-activity">Stats</a> •
+<a href="#-lets-connect">Contact</a>
+</p>
 
 </div>
 
@@ -26,488 +26,166 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Software Engineering student** focused on building backend systems, data-driven applications, and cloud-ready software.
+I'm an Egyptian **Software Engineering**, expected to graduate in **2028**, interested in the full journey from building backend systems to processing and engineering data at scale.
 
-My current engineering interests are:
+I enjoy the parts of engineering where things get complicated: understanding how systems work, finding bottlenecks, debugging broken code, designing databases, solving algorithmic problems, and turning messy data into something useful.
 
-* ⚙️ **Backend Engineering**
-* 📊 **Data Engineering**
-* ☁️ **Cloud & DevOps**
-* 🏗️ **Software Architecture**
-* 🧠 **Data Structures & Algorithms**
+My main technical direction combines:
 
-I'm currently working on turning my academic knowledge and projects into **production-oriented engineering skills**.
+- 🏗️ **Backend Engineering** — C#, .NET, ASP.NET Core, APIs & databases
+- 🛠️ **Software Engineering** — OOP, architecture, requirements, UML & system thinking
+- 📊 **Data Engineering** — SQL, Python, ETL, warehousing & Apache Spark
+- 🧠 **Problem Solving** — algorithms, data structures & competitive programming
+- ☁️ **Cloud Engineering** — currently expanding into cloud technologies and data platforms
 
----
-
-## ⚡ What I Build
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center" width="33%">
-
-### ⚙️ Backend
-
-ASP.NET Core
-REST APIs
-Entity Framework Core
-Authentication
-Authorization
-SQL Server
-API Design
-
-</td>
-
-<td align="center" width="33%">
-
-### 📊 Data
-
-SQL
-Python
-Data Processing
-ETL Concepts
-Data Pipelines
-Pandas
-Machine Learning
-
-</td>
-
-<td align="center" width="33%">
-
-### ☁️ Cloud
-
-Docker
-CI/CD
-GitHub Actions
-Linux
-Cloud Deployment
-Monitoring
-Automation
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-<details open>
-<summary><b>💻 Languages</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,cpp,java,python,php,js" />
-
-</div>
-
-<br>
-
-`C#` `C++` `Java` `Python` `PHP` `JavaScript` `SQL`
-
-</details>
-
-<details open>
-<summary><b>⚙️ Backend & Software Engineering</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=dotnet,postman,git,github" />
-
-</div>
-
-<br>
-
-`ASP.NET Core` `ASP.NET MVC` `.NET` `Entity Framework Core` `REST APIs` `JWT` `Identity` `LINQ` `OOP` `SOLID`
-
-</details>
+> **I don't just write code. I build, break, learn, and build again.**
 
 <details>
-<summary><b>🗄️ Databases & Data</b></summary>
-
-<br>
-
-`SQL Server` `MySQL` `PostgreSQL` `MongoDB` `Database Design` `Query Optimization` `Data Processing`
-
-</details>
-
-<details>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-
-<br>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,githubactions,linux,azure" />
-
-</div>
-
-<br>
-
-`Docker` `GitHub Actions` `CI/CD` `Linux` `Cloud Deployment`
-
-</details>
-
-<details>
-<summary><b>🤖 AI & Data Science</b></summary>
-
-<br>
-
-`NumPy` `Pandas` `Scikit-learn` `Matplotlib` `Machine Learning` `AI APIs`
-
-</details>
-
----
-
-## 🚀 Featured Projects
-
-<details open>
-<summary><b>🛒 Lap Shop — E-Commerce System</b></summary>
-
-<br>
-
-An e-commerce application focused on backend development, database management, authentication, and administrative functionality.
-
-**Stack**
-
-`C#` `ASP.NET` `MVC` `Entity Framework` `SQL Server`
-
-**Focus**
-
-* Backend business logic
-* Database design
-* Authentication & authorization
-* Product management
-* Administrative functionality
-
-</details>
-
-<br>
-
-<details>
-<summary><b>🖼️ Online Exhibition</b></summary>
-
-<br>
-
-A database-driven web platform for managing and showcasing artwork.
-
-**Stack**
-
-`PHP` `MySQL` `HTML` `CSS`
-
-**Focus**
-
-* Artwork management
-* Database integration
-* Web application structure
-* User interaction
-
-</details>
-
-<br>
-
-<details>
-<summary><b>✋ Hand Sign Language Recognition</b></summary>
-
-<br>
-
-A machine learning project for recognizing hand signs from image data.
-
-**Stack**
-
-`Python` `Pandas` `Scikit-learn` `Machine Learning`
-
-**Focus**
-
-* Data preprocessing
-* Model training
-* Classification
-* Model evaluation
-
-</details>
-
-<br>
-
-<details>
-<summary><b>⚡ CPU Scheduling Simulator</b></summary>
-
-<br>
-
-An interactive JavaFX application for simulating CPU scheduling algorithms.
-
-**Stack**
-
-`Java` `JavaFX` `Algorithms`
-
-**Focus**
-
-* SJF
-* Priority Scheduling
-* Scheduling simulation
-* Algorithm visualization
-
-</details>
-
----
-
-## 🧠 Engineering Mindset
-
-<div align="center">
+<summary>🧪 My engineering mindset (click to expand)</summary>
 
 ```text
-                         SOFTWARE ENGINEERING
-                                  │
-              ┌───────────────────┼───────────────────┐
-              │                   │                   │
-           BACKEND              DATA               CLOUD
-              │                   │                   │
-            .NET                SQL               Docker
-            APIs                ETL               CI/CD
-          Databases           Pipelines            Linux
-            Auth              Python            Deployment
-              │                   │                   │
-              └───────────────────┼───────────────────┘
-                                  │
-                         SCALABLE SYSTEMS
+Problem → Understand → Break it down → Design → Build
+   → Test → Break it again → Debug → Improve → Ship 🚀
 ```
 
-</div>
+I care about understanding **why** something works, not just making it work once.
+</details>
+
+<div align="right"><a href="#readme-top">↑ back to top</a></div>
 
 ---
 
-## 📊 GitHub Analytics
+## ⚡ What I Work With
+
+### 💻 Languages
+`C#` `C++` `Java` `Python` `PHP` `SQL`
+
+### 🏗️ Backend & Software Engineering
+`ASP.NET Core` `ASP.NET MVC` `.NET Framework` `Entity Framework Core` `JWT` `Identity` `REST APIs` `OOP` `SOLID` `LINQ` `Repository Pattern` `UML` `Requirements Engineering`
+
+### 📊 Data Engineering
+`SQL Server` `T-SQL` `Database Design` `Query Optimization` `ETL/ELT` `Data Cleaning` `Data Transformation` `Data Warehousing` `Python Data Processing` `Apache Spark` `PySpark` `Power BI` `pyodbc` `SQLAlchemy`
+
+### 🧠 Problem Solving
+`Data Structures` `Algorithms` `Dynamic Programming` `Graphs` `Dijkstra` `Binary Search` `Two Pointers` `Bitmasking` `Hashing` `Sparse Tables` `Number Theory` `Greedy`
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=cs,cpp,java,python,php,html,css,dotnet,git,github,postman,docker,aws,azure" />
+</div>
+
+<details>
+<summary>🌱 Currently learning (click to expand)</summary>
+
+```text
+Backend Engineering        Data Engineering           Problem Solving
+├── Advanced ASP.NET Core  ├── Advanced SQL            ├── Algorithms
+├── API Design             ├── ETL / ELT               ├── Data Structures
+├── System Design          ├── Data Warehousing        ├── Competitive Programming
+└── Software Architecture  ├── Spark / PySpark         └── Optimization
+                            └── Cloud Data Platforms
+```
+</details>
+
+<div align="right"><a href="#readme-top">↑ back to top</a></div>
+
+---
+
+## 🧩 Featured Projects
+
+### 🏥 Smart Clinic — ASP.NET Core
+A full-stack clinic management system focused on real-world backend development.
+
+**Highlights:** Authentication & authorization • Role-based functionality • Database-driven workflows • CRUD operations • Backend architecture • Deployment
+
+**Stack:** `C#` `ASP.NET Core` `EF Core` `SQL Server`
+
+---
+
+### ⚙️ SJF vs Priority Scheduler
+An operating-system scheduling simulator built with JavaFX.
+
+**Algorithms & concepts:** Priority Scheduling • SRTF / Preemptive SJF • Aging • Starvation handling • Waiting time • Turnaround time • Response time • Scheduling reports
+
+**Stack:** `Java` `JavaFX` `JDK 24` `OOP`
+
+🔗 [Repository](https://github.com/ZiaddRedaa/SJF-vs-Priority-)
+
+---
+
+### 📊 Northwind Data Analysis
+A practical SQL/data-analysis project using the classic Northwind database.
+
+**Worked with:** Complex SQL queries • Multi-table joins • Aggregations • Revenue analysis • Sales trends • Customer analysis • Supplier/product analysis • Date-based analysis
+
+**Stack:** `SQL Server` `T-SQL` `Python` `pyodbc` `SQLAlchemy`
+
+<div align="right"><a href="#readme-top">↑ back to top</a></div>
+
+---
+
+## 🏆 Problem Solving & Achievements
+
+### 🟣 Codeforces
+- ⭐ **Specialist** — 📈 **1400+ rating** — 🧩 **900+ problems solved**
+- Focused on algorithms, data structures, graphs, DP and mathematical problem solving.
+
+### 🏁 ECPC
+Participated in **3 editions** of the Egyptian Collegiate Programming Contest.
+- 👥 Team of 3 — 🏅 Top 10% among university teams
+
+### 🤖 NTI / ITIDA Machine Learning Internship
+- ⏱️ **120 hours** — 📅 Aug – Sep 2025 — 🏆 **Excellent grade** — 🎯 **Top 20 among 1000+ participants**
+
+<div align="right"><a href="#readme-top">↑ back to top</a></div>
+
+---
+
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img src="./profile-summary-card-output/github/0-profile-details.svg" width="49%" />
-<img src="./profile-summary-card-output/github/3-stats.svg" width="49%" />
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=ZiaddRedaa&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZiaddRedaa&layout=compact&hide_border=true&theme=tokyonight" height="180" />
 
 <br>
 
-<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=ZiaddRedaa&theme=tokyonight&no-frame=true&row=1&column=6" />
 
-<img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="49%" />
-<img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="49%" />
-
-</div>
-
-> These cards are generated automatically by GitHub Actions and stored directly in this repository.
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
+<br>
 
 <img src="https://streak-stats.demolab.com?user=ZiaddRedaa&theme=tokyonight&hide_border=true" />
 
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZiaddRedaa&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+
+<br><br>
+
+<!-- Contribution snake — requires a one-time GitHub Action, see note below -->
+<img src="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-contribution-grid-snake.svg" width="95%" alt="snake animation"/>
+
 </div>
+
+<div align="right"><a href="#readme-top">↑ back to top</a></div>
 
 ---
 
-## 🐍 Contribution Snake
+## 📫 Let's Connect
 
 <div align="center">
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake-dark.svg">
+<a href="https://github.com/ZiaddRedaa"><img src="https://img.shields.io/badge/GitHub-ZiaddRedaa-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://linkedin.com/in/ziadreda"><img src="https://img.shields.io/badge/LinkedIn-Ziad%20Reda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ziaddredaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-ziaddredaa%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<source
- media="(prefers-color-scheme: light)"
- srcset="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake.svg">
-
-<img
- src="https://raw.githubusercontent.com/ZiaddRedaa/ZiaddRedaa/output/github-snake.svg"
- alt="GitHub Contribution Snake"
- width="90%"> </picture>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=ZiaddRedaa&theme=tokyo-night&hide_border=true&area=true"
-width="100%"
-/>
-
-</div>
-
----
-
-## 🧠 Competitive Programming
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/C%2B%2B-Problem%20Solving-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
-<img src="https://img.shields.io/badge/ECPC-Competitive%20Programming-111827?style=for-the-badge" />
-
-</div>
+📱 **+20 1271722500** &nbsp;•&nbsp; 📍 **Cairo, Egypt**
 
 <br>
 
-I regularly practice **Data Structures & Algorithms** and competitive programming.
+### 💭 Build it. Break it. Understand it. Improve it. Repeat.
 
-**Focus Areas**
+<img src="https://komarev.com/ghpvc/?username=ZiaddRedaa&style=for-the-badge" alt="Profile views" />
 
-`Algorithms` `Data Structures` `STL` `Dynamic Programming` `Problem Solving` `C++`
-
----
-
-## 🎯 Current Focus
-
-<div align="center">
-
-|         Area         | Focus                              |
-| :------------------: | :--------------------------------- |
-|    ⚙️ **Backend**    | ASP.NET Core • APIs • Databases    |
-|     ☁️ **Cloud**     | Docker • CI/CD • Deployment        |
-|      📊 **Data**     | SQL • ETL • Data Pipelines         |
-| 🏗️ **Architecture** | SOLID • Clean Code • System Design |
-|   🧠 **Algorithms**  | Data Structures • Problem Solving  |
-
-</div>
-
----
-
-## 🚧 Currently Building
-
-<div align="center">
-
-```text
-              ☁️ CLOUD
-                 │
-                 ▼
-            ⚙️ BACKEND
-                 │
-                 ▼
-          📊 DATA SYSTEMS
-                 │
-                 ▼
-        🚀 PRODUCTION SOFTWARE
-```
-
-</div>
-
-> My goal is to understand not only how to **write software**, but how to **design, deploy, maintain, and scale it**.
-
----
-
-## 📚 Learning Roadmap
-
-<details>
-<summary>☁️ <b>Cloud Engineering</b></summary>
-
-<br>
-
-* Cloud fundamentals
-* Containers
-* Deployment
-* CI/CD
-* Monitoring
-* Infrastructure
-
-</details>
-
-<details>
-<summary>📊 <b>Data Engineering</b></summary>
-
-<br>
-
-* Advanced SQL
-* ETL
-* Data pipelines
-* Data processing
-* Distributed systems
-* Cloud data services
-
-</details>
-
-<details>
-<summary>🏗️ <b>Software Engineering</b></summary>
-
-<br>
-
-* System Design
-* Clean Architecture
-* Design Patterns
-* Testing
-* Scalability
-* Distributed Systems
-
-</details>
-
----
-
-## ⚡ Fun Zone
-
-<details>
-<summary>👀 Click to see something</summary>
-
-<br>
-
-```bash
-$ whoami
-
-Ziad Reda
-
-$ cat mindset.txt
-
-Build it.
-Break it.
-Understand it.
-Improve it.
-Scale it.
-```
-
-</details>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ziadreda">
-<img src="https://img.shields.io/badge/LinkedIn-Ziad%20Reda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:ziaddredaa@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-ziaddredaa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/ZiaddRedaa">
-<img src="https://img.shields.io/badge/GitHub-ZiaddRedaa-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 First make it work. Then make it right. Then make it scale.
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B61FF&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:0F2027&height=100&section=footer" width="100%"/>
 
 </div>
